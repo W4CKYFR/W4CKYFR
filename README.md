@@ -1,16 +1,13 @@
-## Hi there 👋
+# W4CKYFR
 
-<!--
-**W4CKYFR/W4CKYFR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like to build random things that help others because it makes me feel important<br>
 
-Here are some ideas to get you started:
+## Who am I?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a finnish developer, I like to build things that help others/make things easier for them.<br>
+
+## What am I currently developing?
+
+I'm currently developing a library called [CGL (Core Graphics Library)](https://github.com/W4CKYFR/CGL)<br>
+CGL is made to help making OpenGL projects fun, easy and and fast. It's also made for anyone of any skill level.<br>
+[CGL's official discord](discord.gg/JrsCsKBDtM)
